@@ -1,0 +1,15 @@
+# Compiled binary
+/get-server-certs
+
+# Generated certificate files
+cert-chain.cer
+cert*.cer
+
+# Go test / coverage artifacts
+*.test
+*.out
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
